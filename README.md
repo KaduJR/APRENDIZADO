@@ -1,2 +1,4 @@
-# Hello-World
-primeiro repositório do curso de Git e GitHub
+#OLÁ SENHOR
+Meus aprendizados e avanços
+Codar em python é uma forma de demonstrar sabedoria e dedicação
+
